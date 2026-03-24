@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "insforge": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@insforge/mcp@latest"
+      ],
+      "environment": {
+        "API_KEY": "ik_107206b5f4fd33f1ade5436b096c318c",
+        "API_BASE_URL": "https://qm76y7k6.eu-central.insforge.app"
+      }
+    }
+  }
+}
